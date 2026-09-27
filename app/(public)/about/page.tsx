@@ -13,7 +13,7 @@ function About() {
 
               <ul>
                 <li>
-                 Last Updated: 21-02-2026
+                 Last Updated: 27-09-2026
                 </li>
 
                 <li>
